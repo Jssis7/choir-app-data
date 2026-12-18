@@ -2,6 +2,7 @@
   "soprano": [
     {
       "name": "김해연",
+      "role": "파트장",
       "videoId": "ikceSDiWXig",
       "comment": "반갑습니다~"
     },
@@ -48,6 +49,7 @@
     },
     {
       "name": "김희정",
+      "role": "파트장",
       "videoId": "cXb_dmebotI",
       "comment": "반갑습니다~"
     },
@@ -59,6 +61,7 @@
   ],
   "tenor": [  {
       "name": "정범식",
+      "role": "파트장",
       "videoId": "lVHYBszpkRY",
       "comment": "반갑습니다~"
     },
@@ -80,6 +83,7 @@
   ],
   "bass": [  {
       "name": "이정용",
+      "role": "파트장",
       "videoId": "kpRQKlnA59E",
       "comment": "반갑습니다~"
     },
@@ -106,11 +110,13 @@
   ],
   "director":[  {
       "name": "박정숙",
+      "role": "지휘",
       "videoId": "8tdCMR3Mbh8",
       "comment": "반갑습니다~"
     },
     {
       "name": "안미나",
+      "role": "반주",
       "videoId": "NMY4QwY2rRU",
       "comment": "반갑습니다~"
     }
